@@ -1,0 +1,27 @@
+{
+  "name": "lingshan-ai-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "灵山圣境智慧景区数字人交互系统",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@pixiv/three-vrm": "^3.5.3",
+    "axios": "^1.6.7",
+    "echarts": "^5.5.0",
+    "element-plus": "^2.6.1",
+    "pinia": "^2.1.7",
+    "three": "^0.162.0",
+    "vue": "^3.4.21",
+    "vue-echarts": "^6.7.2",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.1.0"
+  }
+}

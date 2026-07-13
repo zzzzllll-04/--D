@@ -1,0 +1,133 @@
+/**
+ * ==========================================
+ * 灵山圣境智慧景区数字人系统 - 全局样式
+ * 采用精致现代的禅意设计风格
+ * 配色以金色暖色调为主，营造庄重典雅氛围
+ * ==========================================
+ */
+
+/* ============ CSS 变量定义 ============ */
+:root {
+  --primary: #c8a45c;
+  --primary-light: #e8d5a6;
+  --primary-dark: #8b6914;
+  --accent: #d4a853;
+  --bg-primary: #faf8f3;
+  --bg-secondary: #f5efe0;
+  --bg-card: #ffffff;
+  --text-primary: #2c2416;
+  --text-secondary: #6b5d4a;
+  --text-light: #a0978a;
+  --border: #e8dfce;
+  --gradient-primary: linear-gradient(135deg, #c8a45c 0%, #8b6914 100%);
+  --gradient-gold: linear-gradient(135deg, #f5d78a 0%, #c8a45c 50%, #8b6914 100%);
+  --shadow-sm: 0 2px 8px rgba(139, 105, 20, 0.08);
+  --shadow-md: 0 4px 20px rgba(139, 105, 20, 0.12);
+  --shadow-lg: 0 8px 40px rgba(139, 105, 20, 0.16);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============ 滚动条美化 ============ */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--primary-light); border-radius: 3px; }
+
+/* ============ 通用工具类 ============ */
+.gradient-text {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* 主题按钮样式 */
+.theme-btn {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  letter-spacing: 1px;
+}
+.theme-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(200, 164, 92, 0.4);
+}
+.theme-btn:active { transform: translateY(0); }
+
+/* ============ Element Plus 全局覆盖 ============ */
+.el-button--warning {
+  --el-button-bg-color: var(--primary);
+  --el-button-border-color: var(--primary);
+  --el-button-hover-bg-color: var(--primary-dark);
+  --el-button-hover-border-color: var(--primary-dark);
+}
+
+/* ============ 页面通用布局 ============ */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.page-top h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ============ 动画定义 ============ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+@keyframes pulse {
+  0%,100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+}
+@keyframes typing {
+  0% { opacity: 0.3; }
+  50% { opacity: 1; }
+  100% { opacity: 0.3; }
+}
